@@ -178,18 +178,18 @@ Content Editor
 
 ```
 Role: Content Manager
-Email: manager@learnhub.com
-Password: secure123
+Email: editor@example.com
+Password: password123
 Access: Full content workflow (recommended for testing)
 
 Role: System Admin
-Email: sysadmin@learnhub.com
-Password: secure123
+Email: admin@example.com
+Password: password123
 Access: Complete system control
 
 Role: Preview User
-Email: preview@learnhub.com
-Password: secure123
+Email: user@example.com
+Password: password123
 Access: View-only interface
 ```
 
@@ -824,15 +824,3 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 ---
 
-## 🎉 Acknowledgments
-
-Built with ❤️ using:
-- React & Express communities
-- PostgreSQL documentation
-- Docker ecosystem
-
----
-
-**Made with ❤️ for educators and learners worldwide**
-
-*Last Updated: January 12, 2026*
