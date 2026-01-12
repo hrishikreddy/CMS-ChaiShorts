@@ -272,8 +272,8 @@ POST /api/auth/signin
 Content-Type: application/json
 
 {
-  "email": "manager@learnhub.com",
-  "password": "secure123"
+  "email": "admin@example.com",
+  "password": "password123"
 }
 
 Response:
@@ -281,7 +281,7 @@ Response:
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
   "user": {
     "id": "uuid",
-    "email": "manager@learnhub.com",
+    "email": "editor@example.com",
     "role": "manager"
   }
 }
@@ -812,8 +812,6 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 - **Documentation**: Check [docs/](docs/) folder
 - **Issues**: Report bugs on [GitHub Issues](https://github.com/yourusername/learnhub/issues)
-- **Discussions**: Join community discussions
-- **Email**: support@learnhub.com
 
 ### Resources
 
